@@ -2,7 +2,7 @@
 ## Title: |cffe0a87fConvene|r
 ## Notes: Summons for warlocks: people type 123, you click their name. See who is waiting, who is coming and who is here. Others get a small card with their place in line.
 ## Author: Fatedfr
-## Version: 0.2.0
+## Version: 0.3.0
 ## SavedVariables: ConveneDB
 ## IconTexture: Interface\AddOns\Convene\Media\icon
 ## OptionalDeps: CommandCenter
