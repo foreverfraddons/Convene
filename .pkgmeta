@@ -1,0 +1,9 @@
+package-as: Convene
+
+move-folders:
+  Convene/Convene: Convene
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github

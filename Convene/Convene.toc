@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cffe0a87fConvene|r
+## Notes: Summons for warlocks: people type 123, you click their name. See who is waiting, who is coming and who is here. Others get a small card with their place in line.
+## Author: Fatedfr
+## Version: 0.1.0
+## SavedVariables: ConveneDB
+## IconTexture: Interface\AddOns\Convene\Media\icon
+## OptionalDeps: CommandCenter
+## X-License: All rights reserved
+
+Kit\Core.lua
+Kit\Widgets.lua
+Kit\Arrange.lua
+Kit\Window.lua
+List.lua
+Main.lua
